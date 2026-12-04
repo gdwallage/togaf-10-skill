@@ -1,0 +1,249 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Implementation Governance Model",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Implementation Governance Model",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "Once an architecture has been defined, it is necessary to plan how the Transition Architecture that implements the architecture will be governed through implementation. Within organisations that have established architecture functions, there is likely to be a governance framework already in place, but specific processes, organisations, roles, responsibilities, and measures may need to be defined on a project-by-project basis."
+    },
+    {
+     "type": "p",
+     "text": "The Implementation Governance Model ensures that a project transitioning into implementation also smoothly transitions into appropriate Architecture Governance."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output From …",
+      "Input To …"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Governance Processes",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "The purpose of this section is to outline fundamental functionality and attributes: semantic, unambiguous, including security capability and manageability."
+    },
+    {
+     "type": "h2",
+     "text": "Overview"
+    },
+    {
+     "type": "h2",
+     "text": "Governance Processes"
+    }
+   ]
+  },
+  {
+   "heading": "Governance Organisation Structure",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Interfaces: chosen set, supplied."
+    },
+    {
+     "type": "h2",
+     "text": "Governance Structure"
+    },
+    {
+     "type": "guide",
+     "text": "Outline the governance structure; e.g., simple organisation chart showing roles and reporting lines."
+    },
+    {
+     "type": "h2",
+     "text": "Governance Roles and Responsibilities"
+    },
+    {
+     "type": "guide",
+     "text": "Map to business/organisational entities and policies."
+    }
+   ]
+  },
+  {
+   "heading": "Governance Roles and Responsibilities",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Map to business/organisational entities and policies."
+    }
+   ]
+  },
+  {
+   "heading": "Governance Checkpoints and Success/Failure Criteria",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Governance Checkpoints"
+    },
+    {
+     "type": "h2",
+     "text": "Success/Failure Criteria"
+    },
+    {
+     "type": "h2",
+     "text": "Acceptance Procedure"
+    },
+    {
+     "type": "guide",
+     "text": "Describe the process to be used for acceptance/sign-off."
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

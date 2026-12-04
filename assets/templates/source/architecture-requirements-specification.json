@@ -1,0 +1,230 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Requirements Specification",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Requirements Specification",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Requirements Specification provides a set of quantitative statements that outline what an implementation project must do in order to comply with the architecture. An Architecture Requirements Specification will typically form a major component of an implementation contract or contract for more detailed Architecture Definition."
+    },
+    {
+     "type": "p",
+     "text": "As mentioned above, the Architecture Requirements Specification is a companion to the Architecture Definition Document, with a complementary objective:"
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Definition Document provides a qualitative view of the solution and aims to communicate the intent of the architect."
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Requirements Specification provides a quantitative view of the solution, stating measurable criteria that must be met during the implementation of the architecture."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Requirements Specification",
+       "B, C, D, E, F, Requirements Management",
+       "C, D, Requirements Management"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Requirements",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Success Measures"
+    },
+    {
+     "type": "h2",
+     "text": "Business Service Contracts"
+    },
+    {
+     "type": "h2",
+     "text": "Application Service Contracts"
+    },
+    {
+     "type": "h2",
+     "text": "Implementation Guidelines"
+    },
+    {
+     "type": "h2",
+     "text": "Implementation Specifications"
+    },
+    {
+     "type": "h2",
+     "text": "Implementation Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Interoperability Requirements"
+    },
+    {
+     "type": "h2",
+     "text": "IT Service Management Requirements"
+    },
+    {
+     "type": "h2",
+     "text": "Constraints"
+    },
+    {
+     "type": "h2",
+     "text": "Assumptions"
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

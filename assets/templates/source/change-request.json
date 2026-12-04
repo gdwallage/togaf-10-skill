@@ -1,0 +1,368 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Change Request",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Change Request",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "This document is a Change Request for the XXX project."
+    },
+    {
+     "type": "p",
+     "text": "During implementation of an architecture, as more facts become known, it is possible that the original Architecture Definition and requirements are not suitable or are not sufficient to complete the implementation of a solution. In these circumstances, it is necessary for implementation projects to either deviate from the suggested architectural approach or to request scope extensions. Additionally, external factors — such as market factors, changes in business strategy, and new technology opportunities — may open up opportunities to extend and refine the architecture."
+    },
+    {
+     "type": "p",
+     "text": "In these circumstances, a Change Request may be submitted in order to kick-start a further cycle of architecture work."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Change Request",
+       "F, G, H",
+       "—"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Change Request",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Basic Details"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Change ID",
+      "ID to uniquely identify this change request"
+     ],
+     "rows": [
+      [
+       "Change Title",
+       "One-line summary title for the change"
+      ],
+      [
+       "Change Requestor",
+       "Name Position Organisation Email Tel."
+      ],
+      [
+       "Change Sponsor(s)",
+       "Details of business sponsors for this change"
+      ],
+      [
+       "Deadline",
+       "Any deadline for implementing the change, including reason"
+      ],
+      [
+       "Repository Reference Number",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Change Description"
+    },
+    {
+     "type": "guide",
+     "text": "Describe the change that is proposed. Other documents may be referenced where necessary."
+    },
+    {
+     "type": "guide",
+     "text": "Documents Included:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "File Name",
+      "Description"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Change Rationale and Impacts"
+    },
+    {
+     "type": "h3",
+     "text": "Drivers for Change"
+    },
+    {
+     "type": "guide",
+     "text": "The following drivers for change are relevant (provide notes on all that apply):"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Business Drivers"
+     ],
+     "rows": [
+      [
+       "Business-as-usual developments"
+      ],
+      [
+       "Business exceptions"
+      ],
+      [
+       "Business innovations"
+      ],
+      [
+       "Business technology innovations"
+      ],
+      [
+       "Strategic change"
+      ],
+      [
+       "Technology Drivers"
+      ],
+      [
+       "New technology reports"
+      ],
+      [
+       "Asset management cost reductions"
+      ],
+      [
+       "Technology withdrawal"
+      ],
+      [
+       "Standards initiatives"
+      ],
+      [
+       "Operational Drivers"
+      ],
+      [
+       "Improvements based on operational experience"
+      ],
+      [
+       "Capacity planning"
+      ]
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "Change Rationale"
+    },
+    {
+     "type": "guide",
+     "text": "Any further rationale to justify the change. Include an analysis of the implications of no change."
+    },
+    {
+     "type": "h3",
+     "text": "Anticipated Impacts"
+    },
+    {
+     "type": "guide",
+     "text": "Provide, as far as possible, a brief initial view on the likely impacts of the change. For example, anticipated architecture rework required, system changes likely to result, affected business areas."
+    },
+    {
+     "type": "guide",
+     "text": "An initial indication only is required here – a full Requirements Impact Assessment may be done as a follow-up activity if further investigation is deemed necessary."
+    },
+    {
+     "type": "h3",
+     "text": "Requirements Impact Assessment"
+    },
+    {
+     "type": "guide",
+     "text": "Throughout the ADM, new information is collected relating to an architecture. As this information is gathered, new facts may come to light that invalidate existing aspects of the architecture. A Requirements Impact Assessment assesses the current architecture requirements and specification to identify changes that should be made and the implications of those changes."
+    },
+    {
+     "type": "table",
+     "header": [
+      "To Be Assessed",
+      "Results"
+     ],
+     "rows": [
+      [
+       "Reference to specific requirements",
+       "[ ]"
+      ],
+      [
+       "Stakeholder priority of the requirements to date",
+       "[ ]"
+      ],
+      [
+       "ADM Phases to be revisited",
+       "[ ]"
+      ],
+      [
+       "Phase to lead on requirements prioritisation",
+       "[ ]"
+      ],
+      [
+       "Results of phase investigations and revised priorities",
+       "[ ]"
+      ],
+      [
+       "Recommendations on management of requirements",
+       "[ ]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

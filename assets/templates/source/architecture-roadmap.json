@@ -1,0 +1,303 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Roadmap",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Roadmap",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Roadmap lists individual work packages that will realise the Target Architecture and lays them out on a timeline to show progression from the Baseline Architecture to the Target Architecture. The Architecture Roadmap highlights individual work packages’ business value at each stage. Transition Architectures necessary to effectively realise the Target Architecture are identified as intermediate steps. The Architecture Roadmap is incrementally developed throughout Phases E and F, and informed by readily identifiable roadmap components from Phase B, C, and D within the ADM."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Roadmap",
+       "B, C, D, E, F",
+       "B, C, D, E, F"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Candidate Roadmap Components",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Identify candidate Architecture Roadmap components based upon gaps between the Baseline and Target Architectures (Phase B, C, and D)."
+    },
+    {
+     "type": "h2",
+     "text": "Business Architecture Candidate Roadmap Components"
+    },
+    {
+     "type": "h2",
+     "text": "Information Systems (Data and Application) Architecture Roadmap Components"
+    },
+    {
+     "type": "h2",
+     "text": "Application Architecture Roadmap Components"
+    }
+   ]
+  },
+  {
+   "heading": "Initial Complete Version of the Architecture Roadmap",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "See [Phase E](https://pubs.opengroup.org/togaf-standard/adm/chap09.html)."
+    },
+    {
+     "type": "h2",
+     "text": "Work Package Portfolio"
+    },
+    {
+     "type": "h3",
+     "text": "Work Package Description (Name, Description, Objectives, Deliverables)"
+    },
+    {
+     "type": "h3",
+     "text": "Functional Requirements"
+    },
+    {
+     "type": "h3",
+     "text": "Dependencies"
+    },
+    {
+     "type": "h3",
+     "text": "Relationship to Opportunity"
+    },
+    {
+     "type": "h3",
+     "text": "Relationship to Architecture Definition Document and Architecture Requirements Specification"
+    },
+    {
+     "type": "h3",
+     "text": "Business Value"
+    },
+    {
+     "type": "h2",
+     "text": "Implementation Factor Catalog"
+    },
+    {
+     "type": "h3",
+     "text": "Risks"
+    },
+    {
+     "type": "h3",
+     "text": "Issues"
+    },
+    {
+     "type": "h3",
+     "text": "Assumptions"
+    },
+    {
+     "type": "h3",
+     "text": "Dependencies"
+    },
+    {
+     "type": "h3",
+     "text": "Actions"
+    },
+    {
+     "type": "h3",
+     "text": "Inputs"
+    },
+    {
+     "type": "h2",
+     "text": "Consolidated Gaps, Solutions, and Dependencies Matrix"
+    },
+    {
+     "type": "h3",
+     "text": "Architecture Domain"
+    },
+    {
+     "type": "h3",
+     "text": "Gap"
+    },
+    {
+     "type": "h3",
+     "text": "Potential Solutions"
+    },
+    {
+     "type": "h3",
+     "text": "Dependencies"
+    },
+    {
+     "type": "h2",
+     "text": "Transition Architectures"
+    },
+    {
+     "type": "guide",
+     "text": "Could reference the Architecture Definition document."
+    },
+    {
+     "type": "h2",
+     "text": "Implementation Recommendations"
+    },
+    {
+     "type": "h3",
+     "text": "Criteria Measures of Effectiveness of Projects"
+    },
+    {
+     "type": "h3",
+     "text": "Risks and Issues"
+    },
+    {
+     "type": "h3",
+     "text": "Solution Building Blocks"
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

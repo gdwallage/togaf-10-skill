@@ -1,0 +1,374 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Contract",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Contract",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "Architecture Contracts are the joint agreements between development partners and sponsors on the deliverables, quality, and fitness-for-purpose of an architecture. Successful implementation of these agreements will be delivered through effective Architecture Governance (see [TOGAF Standard: EA Capability and Governance](https://pubs.opengroup.org/togaf-standard/ea-capability-and-governance/index.html)). By implementing a governed approach to the management of contracts, the following will be ensured:"
+    },
+    {
+     "type": "p",
+     "text": "A system of continuous monitoring to check integrity, changes, decision-making, and audit of all architecture-related activities within the organisation"
+    },
+    {
+     "type": "p",
+     "text": "Adherence to the principles, standards, and requirements of the existing or developing architectures"
+    },
+    {
+     "type": "p",
+     "text": "Identification of risks in all aspects of the development and implementation of the architecture(s) covering the internal development against accepted standards, policies, technologies, and products as well as the operational aspects of the architectures such that the organisation can continue its business within a resilient environment"
+    },
+    {
+     "type": "p",
+     "text": "A set of processes and practices that ensure accountability, responsibility, and discipline with regard to the development and usage of all architectural artifacts"
+    },
+    {
+     "type": "p",
+     "text": "A formal understanding of the governance organisation responsible for the contract, their level of authority, and scope of the architecture under the governance of this body"
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the ADM cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Contract",
+       "G",
+       "G, H"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Design and Development Contract",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Introduction and Background"
+    },
+    {
+     "type": "guide",
+     "text": "Overview: The nature of the agreement."
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Scope"
+    },
+    {
+     "type": "h2",
+     "text": "Design Principles and Requirements"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Architecture Principle",
+      "Architecture Requirements"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Conformance Requirements"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Conformance Requirement",
+      "Description"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Development and Management Process Roles"
+    },
+    {
+     "type": "guide",
+     "text": "The nature of development/management process"
+    },
+    {
+     "type": "guide",
+     "text": "Roles involved"
+    },
+    {
+     "type": "guide",
+     "text": "Role responsibilities"
+    },
+    {
+     "type": "h2",
+     "text": "Target Architecture Measures"
+    },
+    {
+     "type": "h2",
+     "text": "Defined Phase of Deliverables"
+    },
+    {
+     "type": "h2",
+     "text": "Prioritised Joint Workplan"
+    },
+    {
+     "type": "h2",
+     "text": "Time Window(s)"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture and Business Metrics"
+    }
+   ]
+  },
+  {
+   "heading": "Stakeholder’s Architecture Contract",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Introduction and Background"
+    },
+    {
+     "type": "guide",
+     "text": "The nature of the agreement."
+    },
+    {
+     "type": "h2",
+     "text": "Strategic Requirements"
+    },
+    {
+     "type": "h2",
+     "text": "Objectives"
+    },
+    {
+     "type": "guide",
+     "text": "The business objectives of this Architecture Work are as follows:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Stakeholder Objective",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Stakeholder Objective 1",
+       "Notes"
+      ],
+      [
+       "Stakeholder Objective 2",
+       "Notes"
+      ]
+     ]
+    },
+    {
+     "type": "guide",
+     "text": "Refer back to the Request for Architecture Work and restate/refine."
+    },
+    {
+     "type": "h2",
+     "text": "Scope"
+    },
+    {
+     "type": "h2",
+     "text": "Conformance Requirements"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Adopters"
+    },
+    {
+     "type": "h2",
+     "text": "Time Window"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Business Metrics"
+    },
+    {
+     "type": "h2",
+     "text": "Service Architecture"
+    },
+    {
+     "type": "guide",
+     "text": "Service architecture (includes Service Level Agreement (SLA))."
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

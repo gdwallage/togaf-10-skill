@@ -1,0 +1,333 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Capability Assessment",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Capability Assessment",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "Before embarking upon a detailed Architecture Definition, it is valuable to understand the baseline and target capability level of the enterprise. This Capability Assessment can be examined on several levels:"
+    },
+    {
+     "type": "p",
+     "text": "What is the capability level of the enterprise as a whole?"
+    },
+    {
+     "type": "p",
+     "text": "Where does the enterprise wish to increase or optimise capability? What are the architectural focus areas that will support the desired development of the enterprise?"
+    },
+    {
+     "type": "p",
+     "text": "What is the capability or maturity level of the IT function within the enterprise?"
+    },
+    {
+     "type": "p",
+     "text": "What are the likely implications of conducting the architecture project in terms of design governance, operational governance, skills, and organisation structure? What is an appropriate style, level of formality, and amount of detail for the architecture project to fit with the culture and capability of the IT organisation?"
+    },
+    {
+     "type": "p",
+     "text": "What is the capability and maturity of the architecture function within the enterprise?"
+    },
+    {
+     "type": "p",
+     "text": "What architectural assets are currently in existence? Are they maintained and accurate? What standards and reference models need to be considered? Are there likely to be opportunities to create re-usable assets during the architecture project?"
+    },
+    {
+     "type": "p",
+     "text": "Where capability gaps exist, to what extent is the business ready to transform in order to reach the target capability?"
+    },
+    {
+     "type": "p",
+     "text": "What are the risks to transformation, cultural barriers, and other considerations to be addressed beyond the basic capability gap?"
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Capability Assessment",
+       "A, E",
+       "B, C, D, E, F"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Business Capability Assessment",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Capabilities of the Business"
+    },
+    {
+     "type": "h2",
+     "text": "Baseline Performance Assessment"
+    },
+    {
+     "type": "h2",
+     "text": "Future Performance Aspiration"
+    },
+    {
+     "type": "h2",
+     "text": "Baseline Capability Assessment"
+    },
+    {
+     "type": "h2",
+     "text": "Future Capability Assessment"
+    },
+    {
+     "type": "h2",
+     "text": "Impacts to the Business Organisation"
+    },
+    {
+     "type": "guide",
+     "text": "Assessment of likely impacts to the Business organisation resulting from successful deployment of the transition architecture."
+    }
+   ]
+  },
+  {
+   "heading": "IT Capability Assessment",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Baseline Maturity Level of Change Process"
+    },
+    {
+     "type": "h2",
+     "text": "Target Maturity Level of Change Process"
+    },
+    {
+     "type": "h2",
+     "text": "Baseline Maturity Level of Operational Processes"
+    },
+    {
+     "type": "h2",
+     "text": "Target Maturity Level of Operational Processes"
+    },
+    {
+     "type": "h2",
+     "text": "Baseline Capability"
+    },
+    {
+     "type": "h2",
+     "text": "Capacity Assessment"
+    },
+    {
+     "type": "h2",
+     "text": "Impacts to the IT Organisation"
+    },
+    {
+     "type": "guide",
+     "text": "Assessment of likely impacts to the IT organisation resulting from execution of the architecture project."
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Maturity Assessment",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Architecture Governance Processes"
+    },
+    {
+     "type": "h2",
+     "text": "Organisation, Roles, and Responsibilities"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Skills Assessment"
+    },
+    {
+     "type": "h2",
+     "text": "Landscape Definition"
+    },
+    {
+     "type": "h2",
+     "text": "Standards Definition"
+    },
+    {
+     "type": "h2",
+     "text": "Reference Model Definition"
+    },
+    {
+     "type": "h2",
+     "text": "Assessment of Re-Use Potential"
+    }
+   ]
+  },
+  {
+   "heading": "Business Transformation Readiness Assessment",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Readiness Factors"
+    },
+    {
+     "type": "h2",
+     "text": "Vision for Each Readiness Factor"
+    },
+    {
+     "type": "h2",
+     "text": "Current Readiness Ratings"
+    },
+    {
+     "type": "h2",
+     "text": "Target Readiness Ratings"
+    },
+    {
+     "type": "h2",
+     "text": "Readiness Risks"
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

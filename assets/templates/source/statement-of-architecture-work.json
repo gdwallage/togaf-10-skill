@@ -1,0 +1,278 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Statement of Architecture Work",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Statement of Architecture Work",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The [Statement of Architecture Work](https://pubs.opengroup.org/togaf-standard/adm/chap03.html) defines the scope and approach that will be used to complete an architecture development cycle. The Statement of Architecture Work is typically the document against which successful execution of the architecture project will be measured and may form the basis for a contractual agreement between the supplier and consumer of architecture services."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the ADM cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Statement of Architecture Work",
+       "A, B, C, D, E, F, G, H",
+       "B, C, D, E, F, G, H, Requirements Management"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Statement of Architecture Work",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Title"
+    },
+    {
+     "type": "h2",
+     "text": "Project Request and Background"
+    },
+    {
+     "type": "h2",
+     "text": "Project Description and Scope"
+    },
+    {
+     "type": "h2",
+     "text": "Overview of Architecture Vision"
+    },
+    {
+     "type": "h2",
+     "text": "Specific Change of Scope Procedures"
+    },
+    {
+     "type": "h2",
+     "text": "Roles, Responsibilities, and Deliverables"
+    },
+    {
+     "type": "guide",
+     "text": "Where relevant, add a RACI chart – showing key stakeholders and activities, and who is (R)esponsible, (A)ccountable, (C)onsulted, (I)nformed in each case."
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Project Plan and Schedule"
+    },
+    {
+     "type": "h2",
+     "text": "Acceptance Criteria and Procedures"
+    },
+    {
+     "type": "h3",
+     "text": "Metrics and KPIs"
+    },
+    {
+     "type": "guide",
+     "text": "In addition, the following metrics will be used to determine the success of this architecture work:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Metric",
+      "Measurement Technique",
+      "Target Value",
+      "Rationale/Further Notes"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "guide",
+     "text": "Refer back to the Request for Architecture Work and restate/refine."
+    },
+    {
+     "type": "h3",
+     "text": "Acceptance Procedure"
+    },
+    {
+     "type": "guide",
+     "text": "Describe the process to be used for acceptance/sign-off."
+    },
+    {
+     "type": "h2",
+     "text": "Signature Approvals"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Signature",
+      "Date"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

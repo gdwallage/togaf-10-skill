@@ -1,0 +1,468 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Definition Document",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Definition Document",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Definition Document is the deliverable container for the core architectural artifacts created during a project and for important related information. The Architecture Definition Document spans all architecture domains (Business, Data, Application, and Technology) and also examines all relevant states of the architecture (Baseline, Transition, and Target)."
+    },
+    {
+     "type": "p",
+     "text": "A Transition Architecture shows the enterprise at an architecturally significant state between the Baseline and Target Architectures. Transition Architectures are used to describe transitional Target Architectures necessary for effective realisation of the Target Architecture."
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Definition Document is a companion to the Architecture Requirements Specification, with a complementary objective:"
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Definition Document provides a qualitative view of the solution and aims to communicate the intent of the architects"
+    },
+    {
+     "type": "p",
+     "text": "The Architecture Requirements Specification provides a quantitative view of the solution, stating measurable criteria that must be met during the implementation of the architecture"
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [4. Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Definition",
+       "A, B, C, D, E, F",
+       "B, C, D, E, F, G, H"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Definition",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Scope"
+    },
+    {
+     "type": "guide",
+     "text": "The scope of organisations impacted. The scope is first set on the Architecture Definition draft in Phase A and may evolve depending during the next phases and iterations."
+    },
+    {
+     "type": "h2",
+     "text": "Goals, Objectives, and Constraints"
+    },
+    {
+     "type": "h3",
+     "text": "Goals"
+    },
+    {
+     "type": "h3",
+     "text": "Objectives"
+    },
+    {
+     "type": "h3",
+     "text": "Constraints"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Principles"
+    },
+    {
+     "type": "guide",
+     "text": "[Principles](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html) are general rules and guidelines, intended to be enduring and seldom amended, that inform and support the way in which an organisation sets about fulfilling its mission."
+    },
+    {
+     "type": "guide",
+     "text": "May reference the Architecture Principles documentation."
+    },
+    {
+     "type": "table",
+     "header": [
+      "Name",
+      "<Name of Principle>"
+     ],
+     "rows": [
+      [
+       "Statement",
+       "[ ]"
+      ],
+      [
+       "Rationale",
+       "[ ]"
+      ],
+      [
+       "Implications",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Baseline Architecture"
+    },
+    {
+     "type": "guide",
+     "text": "Develop a Baseline Description of the existing Business Architecture, to the extent necessary to support the Target Business Architecture. The scope and level of detail to be defined will depend on the extent to which existing business elements are likely to be carried over into the Target Business Architecture, and on whether Architecture Descriptions exist, as described in [Approach](https://pubs.opengroup.org/togaf-standard/adm/chap04.html). To the extent possible, identify the relevant Business Architecture building blocks, drawing on the Architecture Repository (see the [TOGAF Standard – Architecture Content](https://pubs.opengroup.org/togaf-standard/architecture-content/index.html))."
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Models (For Each State to be Modelled)"
+    },
+    {
+     "type": "guide",
+     "text": "An “Architecture Model” is a representation of a subject of interest. A model provides a smaller scale, simplified, and/or abstract representation of the subject matter."
+    },
+    {
+     "type": "h3",
+     "text": "Business Architecture Models"
+    },
+    {
+     "type": "h3",
+     "text": "Data Architecture Models"
+    },
+    {
+     "type": "h3",
+     "text": "Application Architecture Models"
+    },
+    {
+     "type": "h3",
+     "text": "Technology Architecture Models"
+    }
+   ]
+  },
+  {
+   "heading": "Rationale and Justification for Architectural Approach",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Rationale"
+    },
+    {
+     "type": "h2",
+     "text": "Approach"
+    }
+   ]
+  },
+  {
+   "heading": "Mapping to Architecture Repository",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Mapping to Architecture Landscape"
+    },
+    {
+     "type": "h2",
+     "text": "Mapping to Reference Models"
+    },
+    {
+     "type": "h2",
+     "text": "Mapping to Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Re-Use Assessment"
+    }
+   ]
+  },
+  {
+   "heading": "Gap Analysis",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "A key step in validating an architecture is to consider what may have been forgotten. The architecture must support all of the essential information processing needs of the organisation. The most critical source of gaps that should be considered is stakeholder concerns that have not been addressed in prior architectural work; see [Gap Analysis](https://pubs.opengroup.org/togaf-standard/adm-techniques/chap05.html)."
+    },
+    {
+     "type": "guide",
+     "text": "Potential sources of gaps include:"
+    },
+    {
+     "type": "guide",
+     "text": "Business domain gaps:"
+    },
+    {
+     "type": "guide",
+     "text": "People gaps (e.g., cross-training requirements)"
+    },
+    {
+     "type": "guide",
+     "text": "Process gaps (process inefficiencies)"
+    },
+    {
+     "type": "guide",
+     "text": "Tools gaps (e.g., duplicate or missing tool functionality)"
+    },
+    {
+     "type": "guide",
+     "text": "Information gaps"
+    },
+    {
+     "type": "guide",
+     "text": "Measurement gaps"
+    },
+    {
+     "type": "guide",
+     "text": "Financial gaps"
+    },
+    {
+     "type": "guide",
+     "text": "Facilities gaps (buildings, office space, etc.)"
+    },
+    {
+     "type": "guide",
+     "text": "Data domain gaps:"
+    },
+    {
+     "type": "guide",
+     "text": "Data not of sufficient currency"
+    },
+    {
+     "type": "guide",
+     "text": "Data not located where it is needed"
+    },
+    {
+     "type": "guide",
+     "text": "Not the data that is needed"
+    },
+    {
+     "type": "guide",
+     "text": "Data not available when needed"
+    },
+    {
+     "type": "guide",
+     "text": "Data not created"
+    },
+    {
+     "type": "guide",
+     "text": "Data not consumed"
+    },
+    {
+     "type": "guide",
+     "text": "Data relationship gaps"
+    },
+    {
+     "type": "guide",
+     "text": "Applications impacted, eliminated, or created"
+    },
+    {
+     "type": "guide",
+     "text": "Technologies impacted, eliminated, or created"
+    }
+   ]
+  },
+  {
+   "heading": "Resolve Impact Across the Architecture Landscape",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Once the Business Architecture is finalised, it is necessary to understand any wider [impacts](https://pubs.opengroup.org/togaf-standard/adm/chap04.html) or implications."
+    },
+    {
+     "type": "h2",
+     "text": "Impact on Pre-Existing Architectures"
+    },
+    {
+     "type": "guide",
+     "text": "Does this Business Architecture create an impact on any pre-existing architectures?"
+    },
+    {
+     "type": "h2",
+     "text": "Recent Changes Impacting the Business Architecture"
+    },
+    {
+     "type": "guide",
+     "text": "Have recent changes been made that impact on the Business Architecture?"
+    },
+    {
+     "type": "h2",
+     "text": "Opportunities"
+    },
+    {
+     "type": "guide",
+     "text": "Are there any opportunities to leverage work from this Business Architecture in other areas of the organisation?"
+    },
+    {
+     "type": "h2",
+     "text": "Impact on Other Projects"
+    },
+    {
+     "type": "guide",
+     "text": "Will this Business Architecture be impacted by other projects (including those planned as well as those currently in progress)?"
+    }
+   ]
+  },
+  {
+   "heading": "Transition Architecture",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Definition of Transition States"
+    },
+    {
+     "type": "h2",
+     "text": "Business Architecture for Each Transition State"
+    },
+    {
+     "type": "h2",
+     "text": "Data Architecture for Each Transition State"
+    },
+    {
+     "type": "h2",
+     "text": "Application Architecture for Each Transition State"
+    },
+    {
+     "type": "h2",
+     "text": "Technology Architecture for Each Transition State"
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

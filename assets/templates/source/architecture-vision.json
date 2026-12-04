@@ -1,0 +1,268 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Vision",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Vision",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The [Architecture Vision](https://pubs.opengroup.org/togaf-standard/adm/chap03.html) is created early on in the ADM cycle. It provides a summary of the changes to the enterprise that will accrue from successful deployment of the Target Architecture. The purpose of the Architecture Vision is to provide key stakeholders with a formally agreed outcome. Early agreement on the outcome enables the architects to focus on the detail necessary to validate feasibility. Providing an Architecture Vision also supports stakeholder communication by providing a summary version of the full Architecture Definition."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Vision",
+       "A, E",
+       "B, C, D, E, F, G, H Requirements Management"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Problem Description",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Stakeholders and their Concerns"
+    },
+    {
+     "type": "guide",
+     "text": "Identify the key stakeholders and their concerns/objectives, and define the key business requirements to be addressed in the architecture engagement. Stakeholder engagement at this stage is intended to accomplish three objectives:"
+    },
+    {
+     "type": "guide",
+     "text": "To identify candidate vision components and requirements to be tested as the Architecture Vision is developed"
+    },
+    {
+     "type": "guide",
+     "text": "To identify candidate scope boundaries for the engagement to limit the extent of architectural investigation required"
+    },
+    {
+     "type": "guide",
+     "text": "To identify stakeholder concerns, issues, and cultural factors that will shape how the architecture is presented and communicated"
+    },
+    {
+     "type": "h2",
+     "text": "List of Issues/Scenarios to be Addressed"
+    },
+    {
+     "type": "guide",
+     "text": "The purpose of this section is to define the business context and problem description for which the vision of the Target Architecture has been produced."
+    },
+    {
+     "type": "guide",
+     "text": "In terms of quality criteria, this section should make clear:"
+    },
+    {
+     "type": "guide",
+     "text": "Business vision statement for the Target Architecture"
+    },
+    {
+     "type": "guide",
+     "text": "Pictorial representation of business context"
+    },
+    {
+     "type": "guide",
+     "text": "Change drivers and opportunities behind this vision for the Target Architecture"
+    }
+   ]
+  },
+  {
+   "heading": "Statement of Architecture",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "See [Statement of Architecture Work.](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)"
+    },
+    {
+     "type": "guide",
+     "text": "Could reference the Statement of Architecture Work document."
+    }
+   ]
+  },
+  {
+   "heading": "Summary Views",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Summary views necessary for the Request for Architecture Work and the Draft Business, Data, Application, and Technology Architectures created."
+    },
+    {
+     "type": "h2",
+     "text": "Value Chain Diagram"
+    },
+    {
+     "type": "guide",
+     "text": "A [Value Chain diagram](https://pubs.opengroup.org/togaf-standard/architecture-content/chap03.html) provides a high-level orientation view of an enterprise and how it interacts with the outside world. In contrast to the more formal organisation map developed within Phase B (Business Architecture), the Value Chain diagram focuses on presentational impact."
+    },
+    {
+     "type": "h2",
+     "text": "Solution Concept Diagram"
+    },
+    {
+     "type": "guide",
+     "text": "A [Solution Concept diagram](https://pubs.opengroup.org/togaf-standard/architecture-content/chap03.html) provides a high-level orientation of the solution that is envisaged in order to meet the objectives of the architecture engagement. In contrast to the more formal and detailed architecture diagrams developed in the following phases, the solution concept represents a “pencil sketch” of the expected solution at the outset of the engagement."
+    }
+   ]
+  },
+  {
+   "heading": "Mapped Stakeholders Requirements",
+   "blocks": []
+  },
+  {
+   "heading": "Draft Architecture Definition Document Reference",
+   "blocks": []
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

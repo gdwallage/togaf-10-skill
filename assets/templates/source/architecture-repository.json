@@ -1,0 +1,351 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Architecture Repository",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Architecture Repository",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "The [Architecture Repository](https://pubs.opengroup.org/togaf-standard/architecture-content/chap07.html) acts as a holding area for all architecture-related projects within the enterprise. The repository allows projects to manage their deliverables, locate re-usable assets, and publish outputs to stakeholders and other interested parties."
+    },
+    {
+     "type": "h2",
+     "text": "Output and Input"
+    },
+    {
+     "type": "p",
+     "text": "The TOGAF® Content Framework (see [Architecture Deliverables](https://pubs.opengroup.org/togaf-standard/architecture-content/chap04.html)) identifies deliverables that are produced as outputs from executing the Architecture Development Method (ADM) cycle and potentially consumed as inputs at other points in the ADM."
+    },
+    {
+     "type": "p",
+     "text": "This deliverable is produced, updated, and consumed by the ADM Phases:"
+    },
+    {
+     "type": "table",
+     "header": [
+      "Deliverable",
+      "Output from…",
+      "Input to…"
+     ],
+     "rows": [
+      [
+       "Architecture Vision",
+       "Preliminary",
+       "Preliminary, A, B, C, D, E, F, G, H, Requirements Management"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Landscape",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Strategic Architectures"
+    },
+    {
+     "type": "h2",
+     "text": "Segment Architectures"
+    },
+    {
+     "type": "h2",
+     "text": "Capability Architectures"
+    }
+   ]
+  },
+  {
+   "heading": "Reference Library",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Overview"
+    },
+    {
+     "type": "h2",
+     "text": "Standards Bodies"
+    },
+    {
+     "type": "h2",
+     "text": "Product and Service Vendors"
+    },
+    {
+     "type": "h2",
+     "text": "Industry Communities or Forums"
+    },
+    {
+     "type": "h2",
+     "text": "Standard Templates"
+    },
+    {
+     "type": "h2",
+     "text": "Enterprise Best Practice"
+    },
+    {
+     "type": "h2",
+     "text": "Reference Architectures"
+    },
+    {
+     "type": "h2",
+     "text": "Reference Models"
+    },
+    {
+     "type": "h2",
+     "text": "Viewpoint Library"
+    },
+    {
+     "type": "h2",
+     "text": "Templates"
+    }
+   ]
+  },
+  {
+   "heading": "Standards Library",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Overview"
+    },
+    {
+     "type": "h2",
+     "text": "Legal and Regulatory"
+    },
+    {
+     "type": "h2",
+     "text": "Industry"
+    },
+    {
+     "type": "h2",
+     "text": "Organisational"
+    },
+    {
+     "type": "h2",
+     "text": "Standards Classification"
+    },
+    {
+     "type": "h2",
+     "text": "Business Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Data Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Application Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Technology Standards"
+    }
+   ]
+  },
+  {
+   "heading": "Governance Repository",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Overview"
+    },
+    {
+     "type": "h2",
+     "text": "Decision Log"
+    },
+    {
+     "type": "h2",
+     "text": "Compliance Assessments"
+    },
+    {
+     "type": "h2",
+     "text": "Capability Assessments"
+    },
+    {
+     "type": "h2",
+     "text": "Calendar"
+    },
+    {
+     "type": "h2",
+     "text": "Project Portfolio"
+    },
+    {
+     "type": "h2",
+     "text": "Performance Measurement"
+    }
+   ]
+  },
+  {
+   "heading": "Solutions Landscape",
+   "blocks": []
+  },
+  {
+   "heading": "The Enterprise Repository",
+   "blocks": []
+  },
+  {
+   "heading": "External Repositories",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "External Reference Models"
+    },
+    {
+     "type": "h2",
+     "text": "External Standards"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Board Approvals"
+    }
+   ]
+  },
+  {
+   "heading": "Architecture Capability",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Skills Repository"
+    },
+    {
+     "type": "h2",
+     "text": "Organisation Structure"
+    },
+    {
+     "type": "h2",
+     "text": "Architecture Charter"
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "template": true,
+ "meta": {
+  "report_type": "TOGAF® Template",
+  "title": "Solution Building Blocks",
+  "subtitle": "TOGAF® deliverable template, version 2.0, July 2024",
+  "prepared_for": "[Client name]",
+  "prepared_by": "[Author or team]",
+  "date": "[DD Month YYYY]",
+  "version": "[0.1]",
+  "classification": "[Public | Client Confidential | Internal]",
+  "status": "[Draft | In review | Approved | Issued]",
+  "owner": "[Name, role]",
+  "client": "[Project name, engagement reference]",
+  "header_title": "Solution Building Blocks",
+  "version_history": [
+   [
+    "[0.1]",
+    "[DD/MM/YYYY]",
+    "[Name]",
+    "[Initial draft]"
+   ],
+   [
+    "[ ]",
+    "[ ]",
+    "[ ]",
+    "[ ]"
+   ]
+  ]
+ },
+ "options": {
+  "document_control": {
+   "guidance": true,
+   "publishing_metadata": false,
+   "approvals": [
+    [
+     "Author",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Reviewer",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ],
+    [
+     "Approver",
+     "[Name]",
+     "[ ]",
+     "[ ]"
+    ]
+   ]
+  },
+  "contents": true,
+  "back_cover": true,
+  "english": "regional"
+ },
+ "sections": [
+  {
+   "heading": "Purpose of this Document",
+   "blocks": [
+    {
+     "type": "callout",
+     "label": "Note",
+     "text": "This document provides a generic template. It may require tailoring to suit a specific client and project situation."
+    },
+    {
+     "type": "p",
+     "text": "Solution Building Blocks (SBBs) relate to the Solutions Continuum, and may be either procured or developed."
+    },
+    {
+     "type": "p",
+     "text": "SBB characteristics are:"
+    },
+    {
+     "type": "p",
+     "text": "Define what products and components will implement the functionality"
+    },
+    {
+     "type": "p",
+     "text": "Define the implementation"
+    },
+    {
+     "type": "p",
+     "text": "Fulfil business requirements"
+    },
+    {
+     "type": "p",
+     "text": "Be product or vendor-aware"
+    },
+    {
+     "type": "h2",
+     "text": "Building Blocks Process"
+    },
+    {
+     "type": "p",
+     "text": "The process of building block definition takes place gradually as the TOGAF® Architecture Development Method (ADM) is followed, mainly in Phases A, B, C, and D. It is an evolutionary and iterative process because as definition proceeds, detailed information about the functionality required, the constraints imposed on the architecture, and the availability of products may affect the choice and the content of building blocks."
+    },
+    {
+     "type": "p",
+     "text": "The key phases and steps of the ADM at which building blocks are evolved and specified are summarised in the following figure. The major work in these steps consists of identifying the ABBs required to meet the business goals and objectives. The selected set of ABBs is then refined in an iterative process to arrive at a set of SBBs which can either be bought off-the-shelf or custom developed."
+    }
+   ]
+  },
+  {
+   "heading": "Building Blocks",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "The purpose of this section is to outline specific functionality and attributes: semantic, unambiguous, including security capability and manageability."
+    },
+    {
+     "type": "h2",
+     "text": "Specific Functionality"
+    },
+    {
+     "type": "h2",
+     "text": "Attributes"
+    },
+    {
+     "type": "guide",
+     "text": "Specifications of attributes shared across the environment (not to be confused with functionality) such as security, manageability, localizability, scalability."
+    },
+    {
+     "type": "h2",
+     "text": "Performance"
+    },
+    {
+     "type": "h2",
+     "text": "Configurability"
+    },
+    {
+     "type": "h2",
+     "text": "Drivers and Constraints"
+    },
+    {
+     "type": "guide",
+     "text": "Design drivers and constraints, including the physical architecture."
+    }
+   ]
+  },
+  {
+   "heading": "Interfaces",
+   "blocks": [
+    {
+     "type": "guide",
+     "text": "Interfaces: chosen set, supplied."
+    },
+    {
+     "type": "h2",
+     "text": "Overview"
+    },
+    {
+     "type": "h2",
+     "text": "Interoperability"
+    },
+    {
+     "type": "guide",
+     "text": "Interoperability and relationship with other building blocks."
+    },
+    {
+     "type": "h2",
+     "text": "Dependent Building Blocks"
+    },
+    {
+     "type": "guide",
+     "text": "Describe dependent building blocks with required functionality and named user interfaces."
+    },
+    {
+     "type": "h2",
+     "text": "Required Solution Building Blocks"
+    },
+    {
+     "type": "guide",
+     "text": "Required SBBs used with required functionality and names of the interfaces used."
+    }
+   ]
+  },
+  {
+   "heading": "Mapping",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "SBB Mapping"
+    },
+    {
+     "type": "guide",
+     "text": "The purpose of this section is to describe mapping from the SBBs to the IT topology and operational policies."
+    },
+    {
+     "type": "guide",
+     "text": "Mandatory/optional: This section is mandatory."
+    },
+    {
+     "type": "h2",
+     "text": "Relationships Between SBBs and ABBs"
+    },
+    {
+     "type": "guide",
+     "text": "The purpose of this section is to describe relationships between SBBs and ABBs."
+    },
+    {
+     "type": "guide",
+     "text": "Mandatory/optional: This section is mandatory."
+    }
+   ]
+  },
+  {
+   "heading": "Appendix A: Distribution List",
+   "appendix": true,
+   "blocks": [
+    {
+     "type": "table",
+     "header": [
+      "From",
+      "Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "To",
+      "Action*",
+      "Due Date",
+      "Phone/Email"
+     ],
+     "rows": [
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ],
+      [
+       "[ ]",
+       "[ ]",
+       "[ ]",
+       "[ ]"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*Action types: Approve, Review, Inform, File, Action Required, Attend Meeting, Other (please specify)."
+    },
+    {
+     "type": "callout",
+     "label": "Source",
+     "text": "Based on the TOGAF® Template for this deliverable, version 2.0, July 2024, used under the organisation’s licence from The Open Group. TOGAF is a registered trademark of The Open Group."
+    }
+   ]
+  }
+ ]
+}
