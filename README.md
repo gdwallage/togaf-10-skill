@@ -1,6 +1,17 @@
-# togaf-10: TOGAF® 10 skill for AI assistants (v4)
+# TOGAF® 10 Enterprise Architecture Skill (v4)
 
-An internal skill that makes an AI assistant a practitioner-grade expert on The TOGAF® Standard, 10th Edition. It is built from C220 Parts 0–5, 26 Series Guides plus the historical G175, and 22 Open Group deliverable templates, and is used under the organisation's Open Group licence (see LICENSE-NOTE.md). It is plain markdown, JSON and Python, so it is not tied to one AI product.
+> **Author & Owner:** Gary Wallage · **Licence:** Proprietary — All Rights Reserved ([`LICENSE`](LICENSE)). Viewing and evaluation only; licensed use by Gary Wallage only. Prepared under Gary Wallage's licence from The Open Group.
+
+A practitioner-grade AI assistant skill for **The TOGAF® Standard, 10th Edition**. Built from **C220 Parts 0–5**, **26 TOGAF Series Guides** (plus the historical G175), and **22 deliverable templates** in Markdown, structured JSON, and unbranded Word (`.docx`) formats. Plain Markdown, JSON, and Python — portable across any AI platform or harness.
+
+```mermaid
+flowchart LR
+    REQ["Architecture Request"] --> MODE{"Decide Mode\n& ADM Phase"}
+    MODE -->|Governance| GOV["Chief Architect Mode\n9-Question Approval Test\nBoard Packs · Gates · Dispensations"]
+    MODE -->|Authoring| AUTH["Authoring Mode\nPlaybooks · 22 Templates\nCatalogs · Matrices · Diagrams"]
+    AUTH --> OUT["Deliverables\nMarkdown (.md)\nStructured JSON (.json)\nUnbranded Word (.docx)"]
+    GOV --> OUT
+```
 
 ## 1. Quick start
 1. Put this folder where your assistant loads skills (section 7), or paste a bundle into its instructions.
@@ -22,7 +33,7 @@ If the mode is unclear the assistant asks one question, and only when the answer
 ## 3. What it can do (workflows A–L)
 - **A. Teach a concept** at beginner, practitioner or executive level.
 - **B. Plan an engagement and tailor the ADM:** phases, iterations, deliverable set, governance hooks, risks.
-- **C. Create a deliverable from a template:** all 22 templates are held as markdown, content JSON and blank branded Word files. The assistant populates every section, flags assumptions and open questions, and produces a Word file (section 6).
+- **C. Create a deliverable from a template:** all 22 templates are held as markdown, content JSON and unbranded Word files. The assistant populates every section, flags assumptions and open questions, and produces a Word file (section 6).
 - **D. Review a deliverable** against the template, C220 Part 4 and the phase gate, with Critical/Major/Minor findings and a fix for each.
 - **E. Trace artifacts and requirements,** producing a traceability table.
 - **F/J. Govern as Chief Architect:** the nine-question approval test, Board packs, compliance reviews, dispensations, principles and standards decisions, capability reviews, phase gates.
@@ -83,7 +94,7 @@ Portability notes:
 - Nothing in SKILL.md depends on a specific model, product or tool name. Branding, presentation and spreadsheet skills are optional; the assistant falls back to portable routes.
 - The assistant reads only the files a workflow names, using relative paths from this folder, so it works with any file-reading tool.
 - If the harness cannot ask questions interactively, the assistant states its assumption and continues.
-- Distributing the skill beyond the organisation, including to another vendor's platform, is distribution under the Open Group licence (LICENSE-NOTE.md). Use private or organisation-scoped installs, not public ones.
+- Use and distribution of TOGAF® materials remain subject to The Open Group's applicable licence terms (`LICENSE-NOTE.md`) and Gary Wallage's proprietary repository licence (`LICENSE`).
 
 ## 8. Folder map
 | Path | Contents |
@@ -102,4 +113,10 @@ Portability notes:
 - **Edit a template:** change `assets/templates/<slug>.md`, then regenerate with `python3 scripts/render_docx_portable.py`.
 - **Check the package:** `python3 scripts/validate_skill.py`, then `python3 scripts/make_bundle.py` to refresh `dist/`.
 
-TOGAF is a registered trademark of The Open Group.
+## 10. Licence & Ownership
+
+**Copyright © 2026 Gary Wallage. All Rights Reserved.**
+
+This repository and all of its contents are **proprietary** and **not open-source or freeware**. Publication on GitHub is for viewing and evaluation only. Any operational, commercial, organisational, or derivative use requires an express written licence from **Gary Wallage**. See [`LICENSE`](LICENSE) and [`LICENSE-NOTE.md`](LICENSE-NOTE.md) for full terms.
+
+TOGAF® is a registered trademark of The Open Group. Prepared under Gary Wallage's licence from The Open Group. Not endorsed by The Open Group.
